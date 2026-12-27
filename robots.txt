@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://lks-chauffage.be/sitemap.xml
+Sitemap: https://lkschauffage.be/sitemap.xml
 
 # Googlebot spécifique
 User-agent: Googlebot
